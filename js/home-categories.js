@@ -6,7 +6,11 @@
     montagem: article => article.category.startsWith("Montagem e Projetos de Pistas") || article.category.startsWith("Montagem ·"),
     colecionismo: article => article.category.startsWith("Colecionismo"),
     historia: article => article.category === "História do Autorama",
-    cenarios: article => article.category === "Cenários e Modelismo"
+    cenarios: article => article.category === "Cenários e Modelismo",
+    manetes: article => article.category === "Manetes e controles",
+    manutencao: article => article.category.startsWith("Manutenção"),
+    comparativos: article => article.category.startsWith("Comparativos"),
+    pistas: article => article.category.startsWith("Pistas")
   };
 
   for (const [key, matches] of Object.entries(groups)) {

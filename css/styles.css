@@ -23,3 +23,5 @@
 
 
 .article-header .article-byline,.project-head .article-byline,.article-head .article-byline{margin:0 0 14px;color:var(--muted);font:12px var(--mono);letter-spacing:.02em}
+
+.search-box-catalog{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,460px);align-items:center}.search-box-catalog .search-status,.search-box-catalog .search-results{grid-column:1/-1}.search-box-catalog .search-status{min-height:1.4em;margin:0}.search-results:empty{display:none}.search-results .featured-card{background:transparent;border-color:#9fb556}.search-results .featured-card-image{background:#e7e9e1}@media(max-width:850px){.search-box-catalog{display:grid;grid-template-columns:1fr}.search-box-catalog form{width:100%}}

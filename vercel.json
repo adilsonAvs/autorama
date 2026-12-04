@@ -7,6 +7,71 @@
       "permanent": true
     },
     {
+      "source": "/articles/01-controle-acelerador/article.html",
+      "destination": "/controle-acelerador-autorama/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/02-frenagem/article.html",
+      "destination": "/frenagem-autorama-curvas/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/03-trajetoria/article.html",
+      "destination": "/trajetoria-autorama-curvas/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/04-aderencia-pneus/article.html",
+      "destination": "/aderencia-pneus-autorama/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/05-tracado/article.html",
+      "destination": "/tracado-pista-autorama-velocidade-curvas/",
+      "permanent": true
+    },
+    {
+      "source": "/autorama-analogico-ou-digital/article.html",
+      "destination": "/autorama-analogico-ou-digital/",
+      "permanent": true
+    },
+    {
+      "source": "/como-projetar-pista-de-autorama/article.html",
+      "destination": "/como-projetar-pista-de-autorama/",
+      "permanent": true
+    },
+    {
+      "source": "/article.html",
+      "destination": "/manutencao-carros-de-autorama/",
+      "permanent": true
+    },
+    {
+      "source": "/cookies.backup-2026-10-15.html",
+      "destination": "/politica-de-cookies.html",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-privacidade.backup-2026-10-15.html",
+      "destination": "/politica-de-privacidade.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade.backup-2026-10-15.html",
+      "destination": "/politica-de-privacidade.html",
+      "permanent": true
+    },
+    {
+      "source": "/cookies.html",
+      "destination": "/politica-de-cookies.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade.html",
+      "destination": "/politica-de-privacidade.html",
+      "permanent": true
+    },
+    {
       "source": "/:slug/index.html",
       "destination": "/:slug/",
       "permanent": true
